@@ -1,4 +1,6 @@
 Do you want your resume to get shortlisted EVERYWHERE?
+
+
 Here's the truth most people miss:
 A resume isn't a biography. It's not your life story, your job history, or your list of duties.
 It's a marketing document — a 6-second pitch designed to do one job: get you the interview.
